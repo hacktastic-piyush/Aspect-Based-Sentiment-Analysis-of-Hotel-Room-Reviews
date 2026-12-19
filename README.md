@@ -7,6 +7,7 @@ The aspect-based sentiment analysis (ABSA) goes beyond simple positive or negati
 <p>It introduces aspect-based sentiment analysis (ABSA), which goes beyond simple positive or negative sentiment to identify specific aspects customers mention, such as room, food, or service, and analyze sentiment for each.</p>
 
 <h3>Aspect-Based Sentiment Analysis Overview</h3>
+<img src="Screenshot 2026-12-19 230429" alt="Dashboard" width="700"/><br>
 <ul>
   <li>ABSA helps understand why customers feel a certain way by analyzing sentiment at the aspect level within reviews.</li>
 <li>It uses both classical rule-based methods and transformer-based deep learning models for fine-grained sentiment detection.</li>
